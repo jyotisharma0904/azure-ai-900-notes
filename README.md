@@ -1,2 +1,9 @@
-# azure-ai-900-notes
-My Azure AI-900 learning journey | MSA 2026 Applicant | Gondia → Google
+# Hi, I'm Jyoti from Gondia 👋
+
+- 🎓 B.A. Graduate 
+- 🎯 Cracking SSC CGL 2026 + Azure AI-900
+- 🌱 Microsoft Student Ambassador Applicant 
+- 🚀 Dream: Building future in Data & AI
+- 📍 Gondia → Google
+
+Currently learning Azure AI Fundamentals to apply for MSA.
